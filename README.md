@@ -40,7 +40,7 @@ As wordlists utilizadas estão disponíveis na pasta `/wordlists`:
 * `users.txt`: usuários comuns e padrões do ambiente.
 * `passwords.txt`: senhas fracas e comuns para simulação.
 
-![Scan Nmap](imagens/01-nmap-scan.png)
+![Scan Nmap](images/01-nmap-scan.png)
 
 ---
 
@@ -59,7 +59,7 @@ medusa -h 192.168.0.15 -U wordlists/users.txt -P wordlists/passwords.txt -M ftp 
 ftp 192.168.0.15
 ```
 
-![FTP Brute Force](imagens/02-ftp-brute-force.png)
+![FTP Brute Force](images/02-ftp-brute-force.png)
 
 ---
 
@@ -77,7 +77,7 @@ medusa -h 192.168.0.15 -u admin -P wordlists/passwords.txt -M web-form \
 * **Resultado:** Senha `password` encontrada para o usuário `admin`.
 * **Validação:** Login realizado com sucesso na interface web do DVWA.
 
-![DVWA Brute Force](imagens/03-dvwa-web-form.png)
+![DVWA Brute Force](images/03-dvwa-web-form.png)
 
 ---
 
@@ -101,7 +101,7 @@ medusa -h 192.168.0.15 -U wordlists/users.txt -p "msfadmin" -M smbnt -t 2
 smbclient -L //192.168.0.15 -U msfadmin
 ```
 
-![SMB Password Spraying](imagens/04-smb-password-spraying.png)
+![SMB Password Spraying](images/04-smb-password-spraying.png)
 
 ---
 
